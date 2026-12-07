@@ -1,4 +1,4 @@
-# MailVia — installateurs
+# Mailvia — installateurs
 
 **MailVia** est un client de messagerie de bureau (IMAP/SMTP) pour Windows et Linux, par
 [Via Software](https://via-software.fr) :
